@@ -1,0 +1,5 @@
+-x
+c++
+-I/opt/homebrew/include
+-I/opt/homebrew/Cellar/mysql-client/9.6.0/include/mysql
+-std=c++17

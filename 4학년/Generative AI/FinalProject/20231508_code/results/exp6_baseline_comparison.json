@@ -1,0 +1,20 @@
+{
+  "No Detection": {
+    "accuracy": 0.14,
+    "token_cost": 0.0,
+    "latency_ms": 0.0,
+    "efficiency": null
+  },
+  "Always Regen": {
+    "accuracy": 0.41,
+    "token_cost": 128.685,
+    "latency_ms": 10725.226792365129,
+    "efficiency": 2.9706360385108386e-07
+  },
+  "Ours (3-tier)": {
+    "accuracy": 0.305,
+    "token_cost": 79.815,
+    "latency_ms": 6647.809192870017,
+    "efficiency": 5.748264925449947e-07
+  }
+}
